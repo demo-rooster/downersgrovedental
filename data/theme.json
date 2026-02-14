@@ -4,69 +4,69 @@
       {
         "label": "primary",
         "color": {
-          "red": 74,
-          "green": 122,
-          "blue": 155,
+          "red": 9,
+          "green": 66,
+          "blue": 117,
           "alpha": 1
         },
-        "hex": "#4a7a9b",
+        "hex": "#094275",
         "accessibility": {
-          "luminance": 0.17,
-          "luminancePercent": "17%",
+          "luminance": 0.05,
+          "luminancePercent": "5%",
           "recommendedTextColor": "#ffffff",
-          "contrastRatio": 4.6,
-          "wcagRating": "AA"
+          "contrastRatio": 10.26,
+          "wcagRating": "AAA"
         }
       },
       {
         "label": "secondary",
         "color": {
-          "red": 61,
-          "green": 100,
-          "blue": 128,
+          "red": 6,
+          "green": 49,
+          "blue": 87,
           "alpha": 1
         },
-        "hex": "#3d6480",
+        "hex": "#063157",
         "accessibility": {
-          "luminance": 0.12,
-          "luminancePercent": "12%",
+          "luminance": 0.03,
+          "luminancePercent": "3%",
           "recommendedTextColor": "#ffffff",
-          "contrastRatio": 5.9,
-          "wcagRating": "AA"
+          "contrastRatio": 13.25,
+          "wcagRating": "AAA"
         }
       },
       {
         "label": "accent",
         "color": {
-          "red": 34,
-          "green": 77,
-          "blue": 131,
+          "red": 78,
+          "green": 142,
+          "blue": 44,
           "alpha": 1
         },
-        "hex": "#224D83",
+        "hex": "#4E8E2C",
         "accessibility": {
-          "luminance": 0.07,
-          "luminancePercent": "7%",
-          "recommendedTextColor": "#ffffff",
-          "contrastRatio": 8.55,
-          "wcagRating": "AAA"
+          "luminance": 0.21,
+          "luminancePercent": "21%",
+          "recommendedTextColor": "#000000",
+          "contrastRatio": 5.23,
+          "wcagRating": "AA"
         }
       },
       {
         "label": "text",
         "color": {
-          "red": 34,
-          "green": 77,
-          "blue": 131,
+          "red": 78,
+          "green": 142,
+          "blue": 44,
           "alpha": 1
         },
-        "hex": "#224D83",
+        "hex": "#4E8E2C",
         "accessibility": {
-          "luminance": 0.07,
-          "luminancePercent": "7%",
-          "recommendedTextColor": "#ffffff",
-          "contrastRatio": 8.55,
-          "wcagRating": "AAA"
+          "luminance": 0.21,
+          "luminancePercent": "21%",
+          "recommendedTextColor": "#000000",
+          "contrastRatio": 5.23,
+          "wcagRating": "AA"
         }
       },
       {
@@ -123,94 +123,94 @@
       {
         "label": "topbar-dark",
         "color": {
-          "red": 61,
-          "green": 100,
-          "blue": 128,
+          "red": 9,
+          "green": 66,
+          "blue": 117,
           "alpha": 1
         },
-        "hex": "#3d6480",
+        "hex": "#094275",
         "accessibility": {
-          "luminance": 0.12,
-          "luminancePercent": "12%",
+          "luminance": 0.05,
+          "luminancePercent": "5%",
           "recommendedTextColor": "#ffffff",
-          "contrastRatio": 5.9,
-          "wcagRating": "AA"
+          "contrastRatio": 10.26,
+          "wcagRating": "AAA"
         }
       }
     ],
     "typography": [
       {
         "label": "font",
-        "font": "'Verdana', helvetica, arial, sans-serif"
+        "font": "'sans-serif', helvetica, arial, sans-serif"
       },
       {
         "label": "font-title",
-        "font": "'Montserrat', sans-serif"
+        "font": "'Poppins', sans-serif"
       }
     ],
-    "logo_url": "https://www.taortho.com/assets/images/logo.png",
+    "logo_url": "https://downersgrovedental.com/wp-content/uploads/2025/05/logo.webp",
     "logo_config": {
       "type": "url",
       "variant": "light",
-      "url": "https://www.taortho.com/assets/images/logo.png"
+      "url": "https://downersgrovedental.com/wp-content/uploads/2025/05/logo.webp"
     },
     "logo_colors": {
       "colors": [
         {
-          "hex": "#3f9ff4",
-          "luminosity_percent": 32,
+          "hex": "#1c3659",
+          "luminosity_percent": 4,
           "count": 3
         },
         {
-          "hex": "#3c9bf0",
-          "luminosity_percent": 31,
+          "hex": "#1c3656",
+          "luminosity_percent": 4,
           "count": 3
         },
         {
-          "hex": "#3c9bf1",
-          "luminosity_percent": 31,
-          "count": 3
-        },
-        {
-          "hex": "#3e9bf0",
-          "luminosity_percent": 31,
+          "hex": "#247036",
+          "luminosity_percent": 12,
           "count": 2
         },
         {
-          "hex": "#3d9df3",
-          "luminosity_percent": 32,
+          "hex": "#1d3557",
+          "luminosity_percent": 3,
           "count": 2
         },
         {
-          "hex": "#090707",
-          "luminosity_percent": 0,
+          "hex": "#1c3557",
+          "luminosity_percent": 3,
           "count": 2
         },
         {
-          "hex": "#070507",
-          "luminosity_percent": 0,
+          "hex": "#256d36",
+          "luminosity_percent": 12,
           "count": 2
         },
         {
-          "hex": "#3da1f8",
-          "luminosity_percent": 33,
+          "hex": "#1d3657",
+          "luminosity_percent": 4,
           "count": 2
         },
         {
-          "hex": "#3d9ff2",
-          "luminosity_percent": 32,
-          "count": 1
+          "hex": "#1e385b",
+          "luminosity_percent": 4,
+          "count": 2
         },
         {
-          "hex": "#3e9ef5",
-          "luminosity_percent": 32,
-          "count": 1
+          "hex": "#1c3456",
+          "luminosity_percent": 3,
+          "count": 2
+        },
+        {
+          "hex": "#256e38",
+          "luminosity_percent": 12,
+          "count": 2
         }
       ],
-      "dominant_color": "#3f9ff4",
-      "avg_luminosity": 25.6,
+      "dominant_color": "#1c3659",
+      "avg_luminosity": 5.9,
       "is_light": false
     },
-    "favicon_url": "https://www.taortho.com/assets/images/icons/favicon.png"
+    "favicon_url": "https://downersgrovedental.com/wp-content/uploads/2025/05/favicon.png"
   }
 }
